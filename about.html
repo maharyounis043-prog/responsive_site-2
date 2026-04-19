@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Younis Mahar - Full Stack Developer PHP JavaScript MySQL Pakistan Portfolio</title>
+    <meta name="description" content="About Younis Mahar Full Stack Developer from Pakistan - PHP, JavaScript, Java, MySQL, NoSQL expert. BS Information Technology student CGPA 3.6">
+    <meta name="keywords" content="Younis Mahar, full stack developer Pakistan, PHP developer, JavaScript developer, web developer Muzaffargarh, portfolio developer">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background: linear-gradient(135deg, #05070a 0%, #0a0f1a 100%); overflow: hidden; }
+        .about-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 150px 5% 100px;
+            text-align: center;
+            position: relative;
+        }
+        .title-glow {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            background: linear-gradient(45deg, #00f2ff, #ff00ff, #00f2ff);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glowShift 3s ease infinite, float 4s ease-in-out infinite;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 0 20px rgba(0, 242, 255, 0.5));
+        }
+        .subtitle {
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            color: #00f2ff;
+            margin-bottom: 2rem;
+            animation: pulse 2s ease infinite;
+        }
+        .tech-stack {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+        .tech-icon {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            color: #00f2ff;
+            transition: all 0.4s ease;
+            animation: bounce 2s infinite;
+        }
+        .tech-icon:hover {
+            transform: scale(1.3) rotate(10deg);
+            filter: drop-shadow(0 0 20px #00f2ff);
+        }
+        .cta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .cta-btn {
+            padding: 1rem 2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            font-size: 1.1rem;
+        }
+        .btn-primary {
+            background: linear-gradient(45deg, #00f2ff, #00c3cc);
+            color: #000;
+            box-shadow: 0 10px 30px rgba(0, 242, 255, 0.4);
+        }
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 242, 255, 0.6);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: #00f2ff;
+            border: 2px solid #00f2ff;
+            backdrop-filter: blur(10px);
+        }
+        .btn-secondary:hover {
+            background: #00f2ff;
+            color: #000;
+            transform: translateY(-5px) scale(1.05);
+        }
+        /* Animations */
+        @keyframes glowShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #00f2ff;
+            border-radius: 50%;
+            animation: floatParticle 6s infinite linear;
+        }
+        @keyframes floatParticle {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+        @media (max-width: 768px) {
+            .about-container { padding: 120px 5% 80px; }
+            .tech-stack { gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <nav>
+        <div class="logo">YOUNIS</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="menu">
+            <a href="index.html" class="smooth-scroll">HOME</a>
+            <a href="about.html" class="smooth-scroll active">ABOUT</a>
+            <a href="index.html" class="smooth-scroll">PROJECTS</a>
+<a href="services.html" class="smooth-scroll">SERVICES</a>
+            <a href="contact.html" class="smooth-scroll">CONTACT</a>
+        </div>
+    </nav>
+
+    <section class="about-container">
+        <h1 class="title-glow" data-aos="zoom-in">Fullstack Developer</h1>
+        <p class="subtitle" data-aos="fade-up" data-aos-delay="300">PHP | JavaScript | Java | SQL | NoSQL</p>
+        
+        <div class="tech-stack" data-aos="fade-up" data-aos-delay="500">
+            <i class="fab fa-php tech-icon" style="animation-delay: 0s"></i>
+            <i class="fab fa-js-square tech-icon" style="animation-delay: 0.2s"></i>
+            <i class="fab fa-java tech-icon" style="animation-delay: 0.4s"></i>
+            <i class="fas fa-database tech-icon" style="animation-delay: 0.6s"></i>
+            <i class="fas fa-server tech-icon" style="animation-delay: 0.8s"></i>
+        </div>
+        
+        <div class="cta-grid">
+            <a href="cv.html" class="cta-btn btn-primary" data-aos="fade-up" data-aos-delay="700">Resume →</a>
+            <a href="contact.html" class="cta-btn btn-secondary" data-aos="fade-up" data-aos-delay="900">Contact</a>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true });
+        
+        // Floating particles
+        function createParticles() {
+            const particles = document.getElementById('particles');
+            for (let i = 0; i < 30; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDuration = (Math.random() * 3 + 4) + 's';
+                particle.style.animationDelay = Math.random() * 2 + 's';
+                particles.appendChild(particle);
+            }
+        }
+        createParticles();
+    </script>
+</body>
+</html>
+

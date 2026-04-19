@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Younis Mahar | Full Stack Developer | Frontend Backend PHP JavaScript MySQL Portfolio Pakistan</title>
+    <meta name="description" content="Younis Mahar Full Stack Developer Services - Frontend HTML CSS JavaScript Responsive, Backend PHP MySQL Java APIs, Full Stack Web Development Portfolio Pakistan Freelancer">
+    <meta name="keywords" content="full stack developer, frontend developer, backend developer, PHP developer, JavaScript developer, MySQL, Java, responsive web design, portfolio website, web development Pakistan, Younis Mahar">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { 
+            background: linear-gradient(135deg, #05070a 0%, #0a0f1a 100%); 
+            overflow-x: hidden;
+        }
+        .services-hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 150px 5% 100px;
+            text-align: center;
+            position: relative;
+        }
+        .hero-title {
+            font-size: clamp(3rem, 8vw, 6rem);
+            background: linear-gradient(45deg, #00f2ff, #ff00ff, #00f2ff);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glowShift 3s ease infinite;
+            margin-bottom: 1rem;
+            filter: drop-shadow(0 0 30px rgba(0, 242, 255, 0.5));
+        }
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.6rem);
+            color: #00f2ff;
+            margin-bottom: 3rem;
+            max-width: 600px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1rem;
+            max-width: 1600px;
+            margin: 0 auto 4rem;
+            justify-items: center;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(0,242,255,0.3);
+            padding: 1.4rem 1.2rem;
+            border-radius: 16px;
+            backdrop-filter: blur(15px);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #00f2ff, #00c3cc, #00f2ff);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+.service-card:hover {
+            transform: translateY(-20px) scale(1.05);
+            border-color: #00f2ff;
+            box-shadow: 0 40px 80px rgba(0,242,255,0.4), 0 0 40px rgba(0,242,255,0.3);
+            background: rgba(0,242,255,0.1);
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(10deg);
+            filter: drop-shadow(0 0 20px currentColor);
+            animation: iconPulse 0.6s ease infinite;
+        }
+        @keyframes iconPulse {
+            0%, 100% { transform: scale(1.2) rotate(10deg); }
+            50% { transform: scale(1.3) rotate(10deg); }
+        }
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .service-title {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+        .service-desc {
+            color: #b0b0b0;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        .service-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        .service-features li {
+            padding: 0.5rem 0;
+            color: #d0d0d0;
+            position: relative;
+            padding-left: 2rem;
+        }
+        .service-features li::before {
+            content: '▹';
+            color: #00f2ff;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .btn-service {
+            padding: 14px 32px;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+            backdrop-filter: blur(10px);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #00f2ff, #00c3cc);
+            color: #000;
+            box-shadow: 0 8px 25px rgba(0,242,255,0.3);
+        }
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 40px rgba(0,242,255,0.5);
+        }
+        .btn-secondary {
+            border: 2px solid #00f2ff;
+            color: #00f2ff;
+            background: transparent;
+        }
+        .btn-secondary:hover {
+            background: #00f2ff;
+            color: #000;
+            transform: translateY(-4px);
+        }
+        @keyframes glowShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        @media (max-width: 768px) {
+            .services-hero { padding: 120px 5% 80px; }
+            .services-grid { 
+                grid-template-columns: 1fr;
+                gap: 1.2rem; 
+                max-width: 100%;
+            }
+            .service-card { padding: 1.6rem 1.6rem; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">YOUNIS</div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="menu">
+            <a href="index.html" class="smooth-scroll">HOME</a>
+            <a href="about.html" class="smooth-scroll">ABOUT</a>
+            <a href="index.html#projects" class="smooth-scroll">PROJECTS</a>
+            <a href="services.html" class="smooth-scroll active">SERVICES</a>
+            <a href="contact.html" class="smooth-scroll">CONTACT</a>
+        </div>
+    </nav>
+
+    <section class="services-hero" data-aos="fade-up">
+        <h1 class="hero-title" data-aos="zoom-in" data-aos-delay="200">Tech Services</h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+            Professional web development solutions tailored to your business needs. 
+            From pixel-perfect frontend to robust backend systems.
+        </p>
+    </section>
+
+    <section style="padding: 100px 5%; max-width: 1400px; margin: auto;">
+        <div class="services-grid">
+            <!-- Frontend Services -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon" style="color: #f7df1e;">🎨</div>
+                <h2 class="service-title">Frontend Development</h2>
+                <p class="service-desc">Modern, responsive user interfaces that captivate and convert.</p>
+                <ul class="service-features">
+                    <li>HTML5, CSS3, JavaScript ES6+</li>
+                    <li>Responsive & Mobile-First Design</li>
+                    <li>Bootstrap 5 & Custom CSS</li>
+                    <li>Pixel-Perfect UI/UX Implementation</li>
+                    <li>AOS Animations & Smooth Interactions</li>
+                    <li>SEO-Optimized Frontend</li>
+                </ul>
+            </div>
+
+            <!-- Backend Services -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon" style="color: #787cb5;">⚙️</div>
+                <h2 class="service-title">Backend Development</h2>
+                <p class="service-desc">Scalable server-side solutions with secure APIs and databases.</p>
+                <ul class="service-features">
+                    <li>PHP 8+ Development & APIs</li>
+                    <li>Java Application Development</li>
+                    <li>MySQL Database Design & Optimization</li>
+                    <li>NoSQL Solutions</li>
+                    <li>CRUD Operations & Authentication</li>
+                    <li>RESTful API Development</li>
+                </ul>
+            </div>
+
+            <!-- Full Stack -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon" style="color: #00f2ff;">🔥</div>
+                <h2 class="service-title">Full Stack Development</h2>
+                <p class="service-desc">Complete web applications from database to deployment.</p>
+                <ul class="service-features">
+                    <li>End-to-End Web Applications</li>
+                    <li>Frontend + Backend Integration</li>
+                    <li>Database-Driven Solutions</li>
+                    <li>Deployment & Performance Optimization</li>
+                    <li>Custom Admin Panels</li>
+                    <li>Maintenance & Updates</li>
+                </ul>
+            </div>
+
+            <!-- Portfolio Websites -->
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon" style="color: #ff6b6b;">💼</div>
+                <h2 class="service-title">Portfolio Websites</h2>
+                <p class="service-desc">Professional portfolio websites to showcase your skills and attract clients.</p>
+                <ul class="service-features">
+                    <li>Custom Portfolio Design</li>
+                    <li>Responsive & Modern Layouts</li>
+                    <li>Project Showcase Sections</li>
+                    <li>Interactive Animations</li>
+                    <li>SEO Optimized</li>
+                    <li>Mobile-First Approach</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn-service btn-primary" data-aos="zoom-in">Start Project</a>
+                <a href="cv.html" class="btn-service btn-secondary" data-aos="zoom-in" data-aos-delay="200">View Resume</a>
+                <a href="index.html#projects" class="btn-service btn-secondary" data-aos="zoom-in" data-aos-delay="400">See Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: false });
+    </script>
+</body>
+</html>
+
